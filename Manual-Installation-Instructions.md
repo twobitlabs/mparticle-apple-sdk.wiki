@@ -47,7 +47,3 @@ If you would like to additionally include any kits there are several additional 
 #### 3. Add the underlying SDK on which the kit depends
 
 This will typically involve downloading their framework and including it in your project along with adding any additional dependencies that don't overlap with mParticle's dependencies.
-
-### Submitting the App Store
-
-You will receive an error if you attempt to submit to the App Store including `Simulator/mParticle_Apple_SDK.framework` - simply swap it out for `App Store/mParticle_Apple_SDK.framework` when you're ready to submit.
